@@ -88,4 +88,6 @@ def get_hpa_course_info():
 
 
 if __name__ == '__main__':
+    # The downside of stdio is, when migrating an existing project into MCP server, the original
+    # debugging info by print or logger might affect the interaction between MCP Host and MCP Server.
     mcp.run(transport='stdio')
